@@ -1,0 +1,31 @@
+{
+  "name": "agent-network-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "render:catalog-diagrams": "tsx --tsconfig tsconfig.json scripts/render-catalog-diagrams.ts",
+    "download:doc-images": "tsx --tsconfig tsconfig.json scripts/download-doc-images.ts",
+    "create:catalog-doc": "tsx --tsconfig tsconfig.json scripts/create-agent-catalog-doc.ts"
+  },
+  "dependencies": {
+    "next": "^15.2.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.2.0",
+    "@eslint/js": "^9.24.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.24.0",
+    "eslint-config-next": "^15.2.4",
+    "puppeteer-core": "^24.43.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
